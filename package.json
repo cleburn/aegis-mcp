@@ -10,7 +10,9 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "tsc --watch"
+    "dev": "tsc --watch",
+    "sync:server-json": "node scripts/sync-server-json.mjs",
+    "version": "node scripts/sync-server-json.mjs && git add server.json"
   },
   "keywords": [
     "mcp",
@@ -27,7 +29,6 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
-    "aegis-mcp-server": "^0.1.2",
     "chokidar": "^4.0.0",
     "minimatch": "^10.0.0",
     "zod": "^3.24.0"
