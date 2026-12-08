@@ -7,6 +7,13 @@
     "aegis-mcp": "./dist/index.js"
   },
   "main": "dist/index.js",
+  "files": [
+    "dist/",
+    "assets/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
